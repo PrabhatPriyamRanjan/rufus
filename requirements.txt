@@ -1,0 +1,15 @@
+# Core retrieval + embeddings
+sentence-transformers==5.5.1
+faiss-cpu==1.13.2
+numpy==2.4.6
+
+# Google Cloud / Vertex AI / Gemini
+google-genai==2.6.0
+google-cloud-aiplatform==1.153.1
+
+# Web scraping (anti-bot via TLS fingerprint impersonation)
+curl_cffi==0.15.0
+beautifulsoup4==4.14.3
+
+# PDF text extraction
+pypdf==6.12.1

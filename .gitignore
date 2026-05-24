@@ -1,0 +1,56 @@
+# --- Secrets / local config ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+gcp-key*.json
+service-account*.json
+credentials.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# --- Generated data (regenerable, large, not source) ---
+scraped_data/
+adjacent_cache/
+image_ocr_cache/
+pdf_cache/
+amway_product_data/
+index/
+
+# --- Build artifacts ---
+.next/
+node_modules/
+dist/
+build/
+
+# --- Logs / scratch ---
+*.log
+/tmp/
+.DS_Store
+.idea/
+.vscode/
+
+# --- Old/unused modules (kept locally, not part of the published project) ---
+data_processor.py
+url_processor.py
+qa_module.py
+main_chatbot.py
+extract_urls.py
+scrape_and_process.py
+pages/
+scripts/
+package.json
+package-lock.json
+Amway Product Chatbot - Project Structure.md
